@@ -1,0 +1,2 @@
+# No suppressed CVEs: fixed packages are upgraded in app/Dockerfile.
+# Reassess this file whenever the base image or vulnerability policy changes.

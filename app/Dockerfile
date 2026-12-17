@@ -1,5 +1,10 @@
 FROM python:3.12-slim
 
+RUN apt-get update \
+    && apt-get install --only-upgrade -y --no-install-recommends \
+        libc-bin libssl3t64 openssl libzstd1 login passwd \
+    && rm -rf /var/lib/apt/lists/*
+
 WORKDIR /app
 
 COPY requirements.txt .
