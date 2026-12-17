@@ -93,3 +93,48 @@ jobs:
           build-args: APP_VERSION=${{ steps.version.outputs.value }}
           tags: ${{ steps.meta.outputs.tags }}
           cache-from: type=gha
+
+  smoke:
+    needs: docker
+    runs-on: ubuntu-latest
+    steps:
+      - name: Login to GHCR
+        uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Pull and run published image
+        run: |
+          docker pull "${IMAGE_NAME}:sha-${GITHUB_SHA}"
+          docker run -d --name smoke-app -p 8000:8000 "${IMAGE_NAME}:sha-${GITHUB_SHA}"
+
+      - name: Check health and application version
+        env:
+          EXPECTED_VERSION: ${{ needs.docker.outputs.app-version }}
+        shell: bash
+        run: |
+          health=""
+          for attempt in {1..30}; do
+            if health=$(curl -fsS http://localhost:8000/health); then
+              break
+            fi
+            sleep 2
+          done
+          if [ -z "$health" ]; then
+            docker logs smoke-app
+            exit 1
+          fi
+          echo "$health"
+          echo "$health" | grep -F '{"status":"ok"}'
+          curl -fsS http://localhost:8000/ | tee root-response.json
+          grep -F "\"version\":\"${EXPECTED_VERSION}\"" root-response.json
+
+      - name: Show container logs on failure
+        if: failure()
+        run: docker logs smoke-app
+
+      - name: Remove smoke container
+        if: always()
+        run: docker rm -f smoke-app
