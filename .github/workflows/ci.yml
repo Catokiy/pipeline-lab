@@ -3,10 +3,14 @@ name: ci
 on:
   push:
     branches: [main]
+    tags: [v*]
 
 permissions:
   contents: read
   packages: write
+
+env:
+  IMAGE_NAME: ghcr.io/catokiy/pipeline-lab
 
 jobs:
   lint-test:
@@ -29,8 +33,30 @@ jobs:
   docker:
     needs: lint-test
     runs-on: ubuntu-latest
+    outputs:
+      app-version: ${{ steps.version.outputs.value }}
     steps:
       - uses: actions/checkout@v4
+
+      - name: Resolve application version
+        id: version
+        shell: bash
+        run: |
+          if [ "$GITHUB_REF_TYPE" = tag ]; then
+            echo "value=${GITHUB_REF_NAME#v}" >> "$GITHUB_OUTPUT"
+          else
+            echo "value=$GITHUB_SHA" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Generate image tags
+        id: meta
+        uses: docker/metadata-action@v5
+        with:
+          images: ${{ env.IMAGE_NAME }}
+          tags: |
+            type=sha,prefix=sha-
+            type=semver,pattern={{version}}
+            type=raw,value=latest,enable=${{ github.ref == 'refs/heads/main' }}
 
       - uses: docker/setup-buildx-action@v3
 
@@ -39,15 +65,15 @@ jobs:
         with:
           context: app
           load: true
-          build-args: APP_VERSION=${{ github.sha }}
-          tags: ghcr.io/catokiy/pipeline-lab:${{ github.sha }}
+          build-args: APP_VERSION=${{ steps.version.outputs.value }}
+          tags: ${{ steps.meta.outputs.tags }}
           cache-from: type=gha
           cache-to: type=gha,mode=max
 
       - name: Scan image with Trivy
         uses: aquasecurity/trivy-action@v0.36.0
         with:
-          image-ref: ghcr.io/catokiy/pipeline-lab:${{ github.sha }}
+          image-ref: ${{ env.IMAGE_NAME }}:sha-${{ github.sha }}
           severity: CRITICAL
           exit-code: "1"
 
@@ -63,8 +89,6 @@ jobs:
         with:
           context: app
           push: true
-          build-args: APP_VERSION=${{ github.sha }}
-          tags: |
-            ghcr.io/catokiy/pipeline-lab:${{ github.sha }}
-            ghcr.io/catokiy/pipeline-lab:latest
+          build-args: APP_VERSION=${{ steps.version.outputs.value }}
+          tags: ${{ steps.meta.outputs.tags }}
           cache-from: type=gha
