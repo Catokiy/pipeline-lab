@@ -1,6 +1,6 @@
 services:
   app:
-    image: localhost:8081/docker-release-local/pipeline-lab:0.1.0
+    image: localhost:8081/docker-release-local/pipeline-lab:0.2.0
     container_name: demo-app
     ports:
       - "8080:8000"
