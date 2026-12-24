@@ -1,0 +1,708 @@
+lint-test	Set up job	﻿2026-12-17T17:24:23.4649525Z Current runner version: '2.338.2'
+lint-test	Set up job	2026-12-17T17:24:23.4686711Z ##[group]Runner Image Provisioner
+lint-test	Set up job	2026-12-17T17:24:23.4688116Z Hosted Compute Agent
+lint-test	Set up job	2026-12-17T17:24:23.4689143Z Version: 20261111.635
+lint-test	Set up job	2026-12-17T17:24:23.4690225Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+lint-test	Set up job	2026-12-17T17:24:23.4691725Z Build Date: 2026-11-11T01:49:01Z
+lint-test	Set up job	2026-12-17T17:24:23.4692897Z Worker ID: {4ead073c-7db5-4311-b9a9-d81c094ee5e9}
+lint-test	Set up job	2026-12-17T17:24:23.4694227Z Region: eastus
+lint-test	Set up job	2026-12-17T17:24:23.4695421Z Cloud: Azure
+lint-test	Set up job	2026-12-17T17:24:23.4696531Z ##[endgroup]
+lint-test	Set up job	2026-12-17T17:24:23.4698937Z ##[group]Operating System
+lint-test	Set up job	2026-12-17T17:24:23.4699976Z Ubuntu
+lint-test	Set up job	2026-12-17T17:24:23.4700953Z 26.04.1
+lint-test	Set up job	2026-12-17T17:24:23.4701815Z LTS
+lint-test	Set up job	2026-12-17T17:24:23.4702791Z ##[endgroup]
+lint-test	Set up job	2026-12-17T17:24:23.4703840Z ##[group]Runner Image
+lint-test	Set up job	2026-12-17T17:24:23.4705175Z Image: ubuntu-26.04
+lint-test	Set up job	2026-12-17T17:24:23.4706175Z Version: 20261129.15.1
+lint-test	Set up job	2026-12-17T17:24:23.4708212Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+lint-test	Set up job	2026-12-17T17:24:23.4711274Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+lint-test	Set up job	2026-12-17T17:24:23.4713014Z ##[endgroup]
+lint-test	Set up job	2026-12-17T17:24:23.4715617Z ##[group]GITHUB_TOKEN Permissions
+lint-test	Set up job	2026-12-17T17:24:23.4718603Z Contents: read
+lint-test	Set up job	2026-12-17T17:24:23.4719679Z Metadata: read
+lint-test	Set up job	2026-12-17T17:24:23.4720609Z ##[endgroup]
+lint-test	Set up job	2026-12-17T17:24:23.4723654Z Secret source: Actions
+lint-test	Set up job	2026-12-17T17:24:23.4725505Z Cache mode: write
+lint-test	Set up job	2026-12-17T17:24:23.4727288Z Prepare workflow directory
+lint-test	Set up job	2026-12-17T17:24:23.5220422Z Prepare all required actions
+lint-test	Set up job	2026-12-17T17:24:23.5326762Z Getting action download info
+lint-test	Set up job	2026-12-17T17:24:23.8114517Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+lint-test	Set up job	2026-12-17T17:24:23.9037088Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+lint-test	Set up job	2026-12-17T17:24:24.0754875Z Complete job name: lint-test
+lint-test	Run actions/checkout@v4	﻿2026-12-17T17:24:24.1630525Z ##[group]Run actions/checkout@v4
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.1631455Z with:
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.1631916Z   repository: Catokiy/pipeline-lab
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.1635951Z   token: ***
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.1636398Z   ssh-strict: true
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.1636837Z   ssh-user: git
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.1637281Z   persist-credentials: true
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.1637768Z   clean: true
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.1638208Z   sparse-checkout-cone-mode: true
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.1638735Z   fetch-depth: 1
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.1639159Z   fetch-tags: false
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.1639587Z   show-progress: true
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.1640027Z   lfs: false
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.1640431Z   submodules: false
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.1640876Z   set-safe-directory: true
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.1641374Z   allow-unsafe-pr-checkout: false
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.1642142Z ##[endgroup]
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.4353298Z Syncing repository: Catokiy/pipeline-lab
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.4356441Z ##[group]Getting Git version info
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.4357884Z Working directory is '/home/runner/work/pipeline-lab/pipeline-lab'
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.4359905Z [command]/usr/bin/git version
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.4381521Z git version 2.56.1
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.4405108Z ##[endgroup]
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.4420049Z Temporarily overriding HOME='/home/runner/work/_temp/f9be742b-80ed-4739-ab96-a9183bd45967' before making global git config changes
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.4422874Z Adding repository directory to the temporary git global config as a safe directory
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.4427665Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/pipeline-lab/pipeline-lab
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.4494320Z Deleting the contents of '/home/runner/work/pipeline-lab/pipeline-lab'
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.4498774Z ##[group]Initializing the repository
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.4503965Z [command]/usr/bin/git init /home/runner/work/pipeline-lab/pipeline-lab
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.4607753Z hint: Using 'master' as the name for the initial branch. This default branch name
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.4616292Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.4619021Z hint: to use in all of your new repositories, which will suppress this warning,
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.4620625Z hint: call:
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.4621572Z hint:
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.4622701Z hint: 	git config --global init.defaultBranch <name>
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.4624155Z hint:
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.4625845Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.4627850Z hint: 'development'. The just-created branch can be renamed via this command:
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.4629513Z hint:
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.4636494Z hint: 	git branch -m <name>
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.4665965Z hint:
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.4673195Z hint: Disable this message with "git config set advice.defaultBranchName false"
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.4676274Z Initialized empty Git repository in /home/runner/work/pipeline-lab/pipeline-lab/.git/
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.4678840Z [command]/usr/bin/git remote add origin https://github.com/Catokiy/pipeline-lab
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.4706383Z ##[endgroup]
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.4707966Z ##[group]Disabling automatic garbage collection
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.4709296Z [command]/usr/bin/git config --local gc.auto 0
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.4750655Z ##[endgroup]
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.4752641Z ##[group]Setting up auth
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.4759116Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.4799060Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.5414206Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.5454630Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.5759607Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.5798484Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.6083008Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.6124580Z ##[endgroup]
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.6126529Z ##[group]Fetching the repository
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.6136669Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +e8e2b8cd01e4bb323d77e5ddf709e3ad8ef29ef3:refs/remotes/origin/main
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.8054614Z From https://github.com/Catokiy/pipeline-lab
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.8056133Z  * [new ref]         e8e2b8cd01e4bb323d77e5ddf709e3ad8ef29ef3 -> origin/main
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.8059265Z ##[endgroup]
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.8060274Z ##[group]Determining the checkout info
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.8062611Z ##[endgroup]
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.8068985Z [command]/usr/bin/git sparse-checkout disable
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.8123860Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.8153455Z ##[group]Checking out the ref
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.8157906Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.8266294Z Switched to a new branch 'main'
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.8271901Z branch 'main' set up to track 'origin/main'.
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.8279723Z ##[endgroup]
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.8330177Z [command]/usr/bin/git log -1 --format=%H
+lint-test	Run actions/checkout@v4	2026-12-17T17:24:24.8358238Z e8e2b8cd01e4bb323d77e5ddf709e3ad8ef29ef3
+lint-test	Run actions/setup-python@v5	﻿2026-12-17T17:24:24.8718234Z ##[group]Run actions/setup-python@v5
+lint-test	Run actions/setup-python@v5	2026-12-17T17:24:24.8719182Z with:
+lint-test	Run actions/setup-python@v5	2026-12-17T17:24:24.8719775Z   python-version: 3.12
+lint-test	Run actions/setup-python@v5	2026-12-17T17:24:24.8720493Z   check-latest: false
+lint-test	Run actions/setup-python@v5	2026-12-17T17:24:24.8730357Z   token: ***
+lint-test	Run actions/setup-python@v5	2026-12-17T17:24:24.8730990Z   update-environment: true
+lint-test	Run actions/setup-python@v5	2026-12-17T17:24:24.8731777Z   allow-prereleases: false
+lint-test	Run actions/setup-python@v5	2026-12-17T17:24:24.8732531Z   freethreaded: false
+lint-test	Run actions/setup-python@v5	2026-12-17T17:24:24.8733417Z ##[endgroup]
+lint-test	Run actions/setup-python@v5	2026-12-17T17:24:25.0138637Z ##[group]Installed versions
+lint-test	Run actions/setup-python@v5	2026-12-17T17:24:25.0270745Z (node:2601) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+lint-test	Run actions/setup-python@v5	2026-12-17T17:24:25.0274772Z (Use `node --trace-deprecation ...` to show where the warning was created)
+lint-test	Run actions/setup-python@v5	2026-12-17T17:24:25.0277202Z Successfully set up CPython (3.12.16)
+lint-test	Run actions/setup-python@v5	2026-12-17T17:24:25.0279530Z ##[endgroup]
+lint-test	Run pip install -r app/requirements-dev.txt	﻿2026-12-17T17:24:25.0445440Z ##[group]Run pip install -r app/requirements-dev.txt
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:25.0446816Z ^[[36;1mpip install -r app/requirements-dev.txt^[[0m
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:25.0497937Z shell: /usr/bin/bash -e {0}
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:25.0498715Z env:
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:25.0499511Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:25.0500967Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:25.0502437Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:25.0503719Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:25.0505388Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:25.0506751Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:25.0605080Z ##[endgroup]
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:25.8609844Z Collecting flask==3.0.3 (from -r /home/runner/work/pipeline-lab/pipeline-lab/app/requirements.txt (line 1))
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:25.8864818Z   Downloading flask-3.0.3-py3-none-any.whl.metadata (3.2 kB)
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:25.9137757Z Collecting pytest==8.3.3 (from -r app/requirements-dev.txt (line 2))
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:25.9174712Z   Downloading pytest-8.3.3-py3-none-any.whl.metadata (7.5 kB)
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:26.2509715Z Collecting ruff==0.6.9 (from -r app/requirements-dev.txt (line 3))
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:26.2556808Z   Downloading ruff-0.6.9-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (25 kB)
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:26.2792951Z Collecting Werkzeug>=3.0.0 (from flask==3.0.3->-r /home/runner/work/pipeline-lab/pipeline-lab/app/requirements.txt (line 1))
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:26.2827959Z   Downloading werkzeug-3.1.9-py3-none-any.whl.metadata (4.1 kB)
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:26.2975988Z Collecting Jinja2>=3.1.2 (from flask==3.0.3->-r /home/runner/work/pipeline-lab/pipeline-lab/app/requirements.txt (line 1))
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:26.3013231Z   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:26.3137227Z Collecting itsdangerous>=2.1.2 (from flask==3.0.3->-r /home/runner/work/pipeline-lab/pipeline-lab/app/requirements.txt (line 1))
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:26.3192901Z   Downloading itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:26.3386854Z Collecting click>=8.1.3 (from flask==3.0.3->-r /home/runner/work/pipeline-lab/pipeline-lab/app/requirements.txt (line 1))
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:26.3426336Z   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:26.3561274Z Collecting blinker>=1.6.2 (from flask==3.0.3->-r /home/runner/work/pipeline-lab/pipeline-lab/app/requirements.txt (line 1))
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:26.3609710Z   Downloading blinker-1.9.0-py3-none-any.whl.metadata (1.6 kB)
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:26.3840564Z Collecting iniconfig (from pytest==8.3.3->-r app/requirements-dev.txt (line 2))
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:26.3877238Z   Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:26.4079985Z Collecting packaging (from pytest==8.3.3->-r app/requirements-dev.txt (line 2))
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:26.4124553Z   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:26.4260516Z Collecting pluggy<2,>=1.5 (from pytest==8.3.3->-r app/requirements-dev.txt (line 2))
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:26.4300280Z   Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:26.4881586Z Collecting MarkupSafe>=2.0 (from Jinja2>=3.1.2->flask==3.0.3->-r /home/runner/work/pipeline-lab/pipeline-lab/app/requirements.txt (line 1))
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:26.4922261Z   Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:26.5007142Z Downloading flask-3.0.3-py3-none-any.whl (101 kB)
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:26.5076651Z Downloading pytest-8.3.3-py3-none-any.whl (342 kB)
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:26.5153079Z Downloading ruff-0.6.9-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (10.9 MB)
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:26.6077265Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 10.9/10.9 MB 122.5 MB/s  0:00:00
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:26.6115811Z Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:26.6180589Z Downloading blinker-1.9.0-py3-none-any.whl (8.5 kB)
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:26.6257710Z Downloading click-8.5.1-py3-none-any.whl (126 kB)
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:26.6329031Z Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:26.6396373Z Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:26.6457434Z Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:26.6513421Z Downloading werkzeug-3.1.9-py3-none-any.whl (228 kB)
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:26.6576054Z Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:26.6635754Z Downloading packaging-26.4-py3-none-any.whl (140 kB)
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:26.7613548Z Installing collected packages: ruff, pluggy, packaging, MarkupSafe, itsdangerous, iniconfig, click, blinker, Werkzeug, pytest, Jinja2, flask
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:27.5893807Z 
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:27.5912019Z Successfully installed Jinja2-3.1.6 MarkupSafe-3.0.4 Werkzeug-3.1.9 blinker-1.9.0 click-8.5.1 flask-3.0.3 iniconfig-2.3.1 itsdangerous-2.2.0 packaging-26.4 pluggy-1.7.0 pytest-8.3.3 ruff-0.6.9
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:27.5921004Z 
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:27.5921424Z [notice] A new release of pip is available: 26.3 -> 26.3.1
+lint-test	Run pip install -r app/requirements-dev.txt	2026-12-17T17:24:27.5921877Z [notice] To update, run: pip install --upgrade pip
+lint-test	Run ruff check app	﻿2026-12-17T17:24:27.6549393Z ##[group]Run ruff check app
+lint-test	Run ruff check app	2026-12-17T17:24:27.6549735Z ^[[36;1mruff check app^[[0m
+lint-test	Run ruff check app	2026-12-17T17:24:27.6584399Z shell: /usr/bin/bash -e {0}
+lint-test	Run ruff check app	2026-12-17T17:24:27.6584655Z env:
+lint-test	Run ruff check app	2026-12-17T17:24:27.6585050Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+lint-test	Run ruff check app	2026-12-17T17:24:27.6585496Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+lint-test	Run ruff check app	2026-12-17T17:24:27.6585953Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+lint-test	Run ruff check app	2026-12-17T17:24:27.6586362Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+lint-test	Run ruff check app	2026-12-17T17:24:27.6586746Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+lint-test	Run ruff check app	2026-12-17T17:24:27.6587141Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+lint-test	Run ruff check app	2026-12-17T17:24:27.6587460Z ##[endgroup]
+lint-test	Run ruff check app	2026-12-17T17:24:27.6703633Z All checks passed!
+lint-test	Run pytest app/tests -v	﻿2026-12-17T17:24:27.6742334Z ##[group]Run pytest app/tests -v
+lint-test	Run pytest app/tests -v	2026-12-17T17:24:27.6742687Z ^[[36;1mpytest app/tests -v^[[0m
+lint-test	Run pytest app/tests -v	2026-12-17T17:24:27.6773996Z shell: /usr/bin/bash -e {0}
+lint-test	Run pytest app/tests -v	2026-12-17T17:24:27.6774261Z env:
+lint-test	Run pytest app/tests -v	2026-12-17T17:24:27.6774527Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+lint-test	Run pytest app/tests -v	2026-12-17T17:24:27.6775193Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+lint-test	Run pytest app/tests -v	2026-12-17T17:24:27.6775705Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+lint-test	Run pytest app/tests -v	2026-12-17T17:24:27.6776095Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+lint-test	Run pytest app/tests -v	2026-12-17T17:24:27.6776490Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+lint-test	Run pytest app/tests -v	2026-12-17T17:24:27.6776905Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+lint-test	Run pytest app/tests -v	2026-12-17T17:24:27.6777230Z ##[endgroup]
+lint-test	Run pytest app/tests -v	2026-12-17T17:24:27.9124705Z ============================= test session starts ==============================
+lint-test	Run pytest app/tests -v	2026-12-17T17:24:27.9126220Z platform linux -- Python 3.12.16, pytest-8.3.3, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.12.16/x64/bin/python
+lint-test	Run pytest app/tests -v	2026-12-17T17:24:27.9127270Z cachedir: .pytest_cache
+lint-test	Run pytest app/tests -v	2026-12-17T17:24:27.9127800Z rootdir: /home/runner/work/pipeline-lab/pipeline-lab
+lint-test	Run pytest app/tests -v	2026-12-17T17:24:27.9128406Z configfile: pytest.ini
+lint-test	Run pytest app/tests -v	2026-12-17T17:24:28.0297904Z collecting ... collected 3 items
+lint-test	Run pytest app/tests -v	2026-12-17T17:24:28.0298382Z 
+lint-test	Run pytest app/tests -v	2026-12-17T17:24:28.0338867Z app/tests/test_app.py::test_index_returns_200 PASSED                     [ 33%]
+lint-test	Run pytest app/tests -v	2026-12-17T17:24:28.0350123Z app/tests/test_app.py::test_index_contains_version PASSED                [ 66%]
+lint-test	Run pytest app/tests -v	2026-12-17T17:24:28.0373309Z app/tests/test_app.py::test_health_is_ok PASSED                          [100%]
+lint-test	Run pytest app/tests -v	2026-12-17T17:24:28.0373839Z 
+lint-test	Run pytest app/tests -v	2026-12-17T17:24:28.0374098Z ============================== 3 passed in 0.13s ===============================
+lint-test	Post Run actions/setup-python@v5	﻿2026-12-17T17:24:28.0795269Z Post job cleanup.
+lint-test	Post Run actions/setup-python@v5	2026-12-17T17:24:28.2012958Z (node:2648) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+lint-test	Post Run actions/setup-python@v5	2026-12-17T17:24:28.2014318Z (Use `node --trace-deprecation ...` to show where the warning was created)
+lint-test	Post Run actions/checkout@v4	﻿2026-12-17T17:24:28.2250899Z Post job cleanup.
+lint-test	Post Run actions/checkout@v4	2026-12-17T17:24:28.3210495Z [command]/usr/bin/git version
+lint-test	Post Run actions/checkout@v4	2026-12-17T17:24:28.3258494Z git version 2.56.1
+lint-test	Post Run actions/checkout@v4	2026-12-17T17:24:28.3300402Z Temporarily overriding HOME='/home/runner/work/_temp/d4d6649f-5f3c-4e4f-99b0-bd35b29cc273' before making global git config changes
+lint-test	Post Run actions/checkout@v4	2026-12-17T17:24:28.3301872Z Adding repository directory to the temporary git global config as a safe directory
+lint-test	Post Run actions/checkout@v4	2026-12-17T17:24:28.3307468Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/pipeline-lab/pipeline-lab
+lint-test	Post Run actions/checkout@v4	2026-12-17T17:24:28.3349622Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+lint-test	Post Run actions/checkout@v4	2026-12-17T17:24:28.3387489Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+lint-test	Post Run actions/checkout@v4	2026-12-17T17:24:28.3768084Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+lint-test	Post Run actions/checkout@v4	2026-12-17T17:24:28.3809950Z http.https://github.com/.extraheader
+lint-test	Post Run actions/checkout@v4	2026-12-17T17:24:28.3834659Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+lint-test	Post Run actions/checkout@v4	2026-12-17T17:24:28.3898043Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+lint-test	Post Run actions/checkout@v4	2026-12-17T17:24:28.4286443Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+lint-test	Post Run actions/checkout@v4	2026-12-17T17:24:28.4333386Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+lint-test	Complete job	﻿2026-12-17T17:24:28.4791076Z Cleaning up orphan processes
+lint-test	Complete job	2026-12-17T17:24:28.5192904Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+docker	Set up job	﻿2026-12-17T17:24:34.4583930Z Current runner version: '2.338.2'
+docker	Set up job	2026-12-17T17:24:34.4603371Z ##[group]Runner Image Provisioner
+docker	Set up job	2026-12-17T17:24:34.4604119Z Hosted Compute Agent
+docker	Set up job	2026-12-17T17:24:34.4604613Z Version: 20261111.635
+docker	Set up job	2026-12-17T17:24:34.4605065Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+docker	Set up job	2026-12-17T17:24:34.4605571Z Build Date: 2026-11-11T01:49:01Z
+docker	Set up job	2026-12-17T17:24:34.4606100Z Worker ID: {098df38b-eaab-439f-b30b-e40c0742806e}
+docker	Set up job	2026-12-17T17:24:34.4606607Z Region: us-west-2
+docker	Set up job	2026-12-17T17:24:34.4607002Z Cloud: AWS
+docker	Set up job	2026-12-17T17:24:34.4607388Z ##[endgroup]
+docker	Set up job	2026-12-17T17:24:34.4608410Z ##[group]Operating System
+docker	Set up job	2026-12-17T17:24:34.4609211Z Ubuntu
+docker	Set up job	2026-12-17T17:24:34.4609593Z 26.04.1
+docker	Set up job	2026-12-17T17:24:34.4609988Z LTS
+docker	Set up job	2026-12-17T17:24:34.4610365Z ##[endgroup]
+docker	Set up job	2026-12-17T17:24:34.4610756Z ##[group]Runner Image
+docker	Set up job	2026-12-17T17:24:34.4611195Z Image: ubuntu-26.04
+docker	Set up job	2026-12-17T17:24:34.4611593Z Version: 20261129.15.1
+docker	Set up job	2026-12-17T17:24:34.4612325Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+docker	Set up job	2026-12-17T17:24:34.4613611Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+docker	Set up job	2026-12-17T17:24:34.4614384Z ##[endgroup]
+docker	Set up job	2026-12-17T17:24:34.4615171Z ##[group]GITHUB_TOKEN Permissions
+docker	Set up job	2026-12-17T17:24:34.4617069Z Contents: read
+docker	Set up job	2026-12-17T17:24:34.4617484Z Metadata: read
+docker	Set up job	2026-12-17T17:24:34.4617903Z ##[endgroup]
+docker	Set up job	2026-12-17T17:24:34.4619792Z Secret source: Actions
+docker	Set up job	2026-12-17T17:24:34.4620427Z Cache mode: write
+docker	Set up job	2026-12-17T17:24:34.4620979Z Prepare workflow directory
+docker	Set up job	2026-12-17T17:24:34.4853352Z Prepare all required actions
+docker	Set up job	2026-12-17T17:24:34.4905060Z Getting action download info
+docker	Set up job	2026-12-17T17:24:34.9473661Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+docker	Set up job	2026-12-17T17:24:36.3077037Z Download action repository 'aquasecurity/trivy-action@v0.36.0' (SHA:ed142fd0673e97e23eac54620cfb913e5ce36c25)
+docker	Set up job	2026-12-17T17:24:36.7170822Z Getting action download info
+docker	Set up job	2026-12-17T17:24:36.9494927Z Download action repository 'aquasecurity/setup-trivy@3fb12ec12f41e471780db15c232d5dd185dcb514' (SHA:3fb12ec12f41e471780db15c232d5dd185dcb514)
+docker	Set up job	2026-12-17T17:24:37.1095874Z Download action repository 'actions/cache@27d5ce7f107fe9357f9df03efb73ab90386fccae' (SHA:27d5ce7f107fe9357f9df03efb73ab90386fccae)
+docker	Set up job	2026-12-17T17:24:37.2789603Z Getting action download info
+docker	Set up job	2026-12-17T17:24:37.4985500Z Download action repository 'actions/cache@9255dc7a253b0ccc959486e2bca901246202afeb' (SHA:9255dc7a253b0ccc959486e2bca901246202afeb)
+docker	Set up job	2026-12-17T17:24:37.7461420Z Download action repository 'actions/checkout@8e8c483db84b4bee98b60c0593521ed34d9990e8' (SHA:8e8c483db84b4bee98b60c0593521ed34d9990e8)
+docker	Set up job	2026-12-17T17:24:37.8090516Z Complete job name: docker
+docker	Run actions/checkout@v4	﻿2026-12-17T17:24:37.8654588Z ##[group]Run actions/checkout@v4
+docker	Run actions/checkout@v4	2026-12-17T17:24:37.8655108Z with:
+docker	Run actions/checkout@v4	2026-12-17T17:24:37.8655391Z   repository: Catokiy/pipeline-lab
+docker	Run actions/checkout@v4	2026-12-17T17:24:37.8657547Z   token: ***
+docker	Run actions/checkout@v4	2026-12-17T17:24:37.8657830Z   ssh-strict: true
+docker	Run actions/checkout@v4	2026-12-17T17:24:37.8658095Z   ssh-user: git
+docker	Run actions/checkout@v4	2026-12-17T17:24:37.8658393Z   persist-credentials: true
+docker	Run actions/checkout@v4	2026-12-17T17:24:37.8658986Z   clean: true
+docker	Run actions/checkout@v4	2026-12-17T17:24:37.8659287Z   sparse-checkout-cone-mode: true
+docker	Run actions/checkout@v4	2026-12-17T17:24:37.8659577Z   fetch-depth: 1
+docker	Run actions/checkout@v4	2026-12-17T17:24:37.8659873Z   fetch-tags: false
+docker	Run actions/checkout@v4	2026-12-17T17:24:37.8660139Z   show-progress: true
+docker	Run actions/checkout@v4	2026-12-17T17:24:37.8660393Z   lfs: false
+docker	Run actions/checkout@v4	2026-12-17T17:24:37.8660650Z   submodules: false
+docker	Run actions/checkout@v4	2026-12-17T17:24:37.8660931Z   set-safe-directory: true
+docker	Run actions/checkout@v4	2026-12-17T17:24:37.8661209Z   allow-unsafe-pr-checkout: false
+docker	Run actions/checkout@v4	2026-12-17T17:24:37.8661688Z ##[endgroup]
+docker	Run actions/checkout@v4	2026-12-17T17:24:41.0954894Z Syncing repository: Catokiy/pipeline-lab
+docker	Run actions/checkout@v4	2026-12-17T17:24:41.0956120Z ##[group]Getting Git version info
+docker	Run actions/checkout@v4	2026-12-17T17:24:41.0956520Z Working directory is '/home/runner/work/pipeline-lab/pipeline-lab'
+docker	Run actions/checkout@v4	2026-12-17T17:24:41.0957185Z [command]/usr/bin/git version
+docker	Run actions/checkout@v4	2026-12-17T17:24:41.0957451Z git version 2.56.1
+docker	Run actions/checkout@v4	2026-12-17T17:24:41.0959677Z ##[endgroup]
+docker	Run actions/checkout@v4	2026-12-17T17:24:41.0970395Z Temporarily overriding HOME='/home/runner/work/_temp/0593034d-4798-4022-88d4-42ca9bb3c0de' before making global git config changes
+docker	Run actions/checkout@v4	2026-12-17T17:24:41.0971446Z Adding repository directory to the temporary git global config as a safe directory
+docker	Run actions/checkout@v4	2026-12-17T17:24:41.0973525Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/pipeline-lab/pipeline-lab
+docker	Run actions/checkout@v4	2026-12-17T17:24:41.1045350Z Deleting the contents of '/home/runner/work/pipeline-lab/pipeline-lab'
+docker	Run actions/checkout@v4	2026-12-17T17:24:41.1050110Z ##[group]Initializing the repository
+docker	Run actions/checkout@v4	2026-12-17T17:24:41.1053005Z [command]/usr/bin/git init /home/runner/work/pipeline-lab/pipeline-lab
+docker	Run actions/checkout@v4	2026-12-17T17:24:41.1919278Z hint: Using 'master' as the name for the initial branch. This default branch name
+docker	Run actions/checkout@v4	2026-12-17T17:24:41.1919941Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+docker	Run actions/checkout@v4	2026-12-17T17:24:41.1920608Z hint: to use in all of your new repositories, which will suppress this warning,
+docker	Run actions/checkout@v4	2026-12-17T17:24:41.1921026Z hint: call:
+docker	Run actions/checkout@v4	2026-12-17T17:24:41.1921236Z hint:
+docker	Run actions/checkout@v4	2026-12-17T17:24:41.1921538Z hint: 	git config --global init.defaultBranch <name>
+docker	Run actions/checkout@v4	2026-12-17T17:24:41.1921836Z hint:
+docker	Run actions/checkout@v4	2026-12-17T17:24:41.1922145Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+docker	Run actions/checkout@v4	2026-12-17T17:24:41.1922562Z hint: 'development'. The just-created branch can be renamed via this command:
+docker	Run actions/checkout@v4	2026-12-17T17:24:41.1922879Z hint:
+docker	Run actions/checkout@v4	2026-12-17T17:24:41.1923130Z hint: 	git branch -m <name>
+docker	Run actions/checkout@v4	2026-12-17T17:24:41.1923368Z hint:
+docker	Run actions/checkout@v4	2026-12-17T17:24:41.1923716Z hint: Disable this message with "git config set advice.defaultBranchName false"
+docker	Run actions/checkout@v4	2026-12-17T17:24:41.1935562Z Initialized empty Git repository in /home/runner/work/pipeline-lab/pipeline-lab/.git/
+docker	Run actions/checkout@v4	2026-12-17T17:24:41.1943828Z [command]/usr/bin/git remote add origin https://github.com/Catokiy/pipeline-lab
+docker	Run actions/checkout@v4	2026-12-17T17:24:41.1998220Z ##[endgroup]
+docker	Run actions/checkout@v4	2026-12-17T17:24:41.1998840Z ##[group]Disabling automatic garbage collection
+docker	Run actions/checkout@v4	2026-12-17T17:24:41.2001926Z [command]/usr/bin/git config --local gc.auto 0
+docker	Run actions/checkout@v4	2026-12-17T17:24:41.2023992Z ##[endgroup]
+docker	Run actions/checkout@v4	2026-12-17T17:24:41.2024569Z ##[group]Setting up auth
+docker	Run actions/checkout@v4	2026-12-17T17:24:41.2029587Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+docker	Run actions/checkout@v4	2026-12-17T17:24:41.2050462Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+docker	Run actions/checkout@v4	2026-12-17T17:24:41.5638773Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+docker	Run actions/checkout@v4	2026-12-17T17:24:41.5672988Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+docker	Run actions/checkout@v4	2026-12-17T17:24:41.5849631Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+docker	Run actions/checkout@v4	2026-12-17T17:24:41.5873000Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+docker	Run actions/checkout@v4	2026-12-17T17:24:41.6049801Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+docker	Run actions/checkout@v4	2026-12-17T17:24:41.6073739Z ##[endgroup]
+docker	Run actions/checkout@v4	2026-12-17T17:24:41.6074273Z ##[group]Fetching the repository
+docker	Run actions/checkout@v4	2026-12-17T17:24:41.6079731Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +e8e2b8cd01e4bb323d77e5ddf709e3ad8ef29ef3:refs/remotes/origin/main
+docker	Run actions/checkout@v4	2026-12-17T17:24:42.0187030Z From https://github.com/Catokiy/pipeline-lab
+docker	Run actions/checkout@v4	2026-12-17T17:24:42.0187842Z  * [new ref]         e8e2b8cd01e4bb323d77e5ddf709e3ad8ef29ef3 -> origin/main
+docker	Run actions/checkout@v4	2026-12-17T17:24:42.0200316Z ##[endgroup]
+docker	Run actions/checkout@v4	2026-12-17T17:24:42.0200923Z ##[group]Determining the checkout info
+docker	Run actions/checkout@v4	2026-12-17T17:24:42.0201510Z ##[endgroup]
+docker	Run actions/checkout@v4	2026-12-17T17:24:42.0201900Z [command]/usr/bin/git sparse-checkout disable
+docker	Run actions/checkout@v4	2026-12-17T17:24:42.0250432Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+docker	Run actions/checkout@v4	2026-12-17T17:24:42.0271672Z ##[group]Checking out the ref
+docker	Run actions/checkout@v4	2026-12-17T17:24:42.0274543Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+docker	Run actions/checkout@v4	2026-12-17T17:24:42.0342080Z Switched to a new branch 'main'
+docker	Run actions/checkout@v4	2026-12-17T17:24:42.0360214Z branch 'main' set up to track 'origin/main'.
+docker	Run actions/checkout@v4	2026-12-17T17:24:42.0396983Z ##[endgroup]
+docker	Run actions/checkout@v4	2026-12-17T17:24:42.0399766Z [command]/usr/bin/git log -1 --format=%H
+docker	Run actions/checkout@v4	2026-12-17T17:24:42.0416175Z e8e2b8cd01e4bb323d77e5ddf709e3ad8ef29ef3
+docker	Build image	﻿2026-12-17T17:24:42.0598837Z ##[group]Run docker build --build-arg APP_VERSION=e8e2b8cd01e4bb323d77e5ddf709e3ad8ef29ef3 \
+docker	Build image	2026-12-17T17:24:42.0599517Z ^[[36;1mdocker build --build-arg APP_VERSION=e8e2b8cd01e4bb323d77e5ddf709e3ad8ef29ef3 \^[[0m
+docker	Build image	2026-12-17T17:24:42.0600020Z ^[[36;1m  -t ghcr.io/catokiy/pipeline-lab:e8e2b8cd01e4bb323d77e5ddf709e3ad8ef29ef3 app^[[0m
+docker	Build image	2026-12-17T17:24:42.0621084Z shell: /usr/bin/bash -e {0}
+docker	Build image	2026-12-17T17:24:42.0621429Z ##[endgroup]
+docker	Build image	2026-12-17T17:24:48.8192080Z #0 building with "default" instance using docker driver
+docker	Build image	2026-12-17T17:24:48.8192441Z 
+docker	Build image	2026-12-17T17:24:48.8192793Z #1 [internal] load build definition from Dockerfile
+docker	Build image	2026-12-17T17:24:48.8193184Z #1 transferring dockerfile: 318B done
+docker	Build image	2026-12-17T17:24:48.8193460Z #1 DONE 0.0s
+docker	Build image	2026-12-17T17:24:48.8193632Z 
+docker	Build image	2026-12-17T17:24:48.8193788Z #2 [internal] load metadata for docker.io/library/python:3.12-slim
+docker	Build image	2026-12-17T17:24:49.0208207Z #2 ...
+docker	Build image	2026-12-17T17:24:49.0208626Z 
+docker	Build image	2026-12-17T17:24:49.0209040Z #3 [auth] library/python:pull token for registry-1.docker.io
+docker	Build image	2026-12-17T17:24:49.0209636Z #3 DONE 0.0s
+docker	Build image	2026-12-17T17:24:49.1708248Z 
+docker	Build image	2026-12-17T17:24:49.1709564Z #2 [internal] load metadata for docker.io/library/python:3.12-slim
+docker	Build image	2026-12-17T17:24:49.4898178Z #2 DONE 0.8s
+docker	Build image	2026-12-17T17:24:49.5962088Z 
+docker	Build image	2026-12-17T17:24:49.5962764Z #4 [internal] load .dockerignore
+docker	Build image	2026-12-17T17:24:49.5963346Z #4 transferring context: 2B done
+docker	Build image	2026-12-17T17:24:49.5963727Z #4 DONE 0.0s
+docker	Build image	2026-12-17T17:24:49.5964061Z 
+docker	Build image	2026-12-17T17:24:49.5964303Z #5 [internal] load build context
+docker	Build image	2026-12-17T17:24:49.5964702Z #5 transferring context: 1.33kB done
+docker	Build image	2026-12-17T17:24:49.5965053Z #5 DONE 0.0s
+docker	Build image	2026-12-17T17:24:49.5965284Z 
+docker	Build image	2026-12-17T17:24:49.5965819Z #6 [1/5] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+docker	Build image	2026-12-17T17:24:49.5966787Z #6 resolve docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016 done
+docker	Build image	2026-12-17T17:24:49.5967626Z #6 sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233 248B / 248B 0.1s done
+docker	Build image	2026-12-17T17:24:49.7399913Z #6 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 12.12MB / 12.12MB 0.2s done
+docker	Build image	2026-12-17T17:24:49.7400910Z #6 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 0B / 29.84MB 0.2s
+docker	Build image	2026-12-17T17:24:49.7401732Z #6 sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 0B / 1.29MB 0.2s
+docker	Build image	2026-12-17T17:24:49.8435918Z #6 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 29.84MB / 29.84MB 0.3s done
+docker	Build image	2026-12-17T17:24:49.8436696Z #6 sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 1.29MB / 1.29MB 0.2s done
+docker	Build image	2026-12-17T17:24:49.9959264Z #6 extracting sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861
+docker	Build image	2026-12-17T17:24:50.2693189Z #6 extracting sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 0.4s done
+docker	Build image	2026-12-17T17:24:50.2693834Z #6 DONE 0.8s
+docker	Build image	2026-12-17T17:24:50.4532353Z 
+docker	Build image	2026-12-17T17:24:50.4533557Z #6 [1/5] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+docker	Build image	2026-12-17T17:24:50.4534604Z #6 extracting sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 0.0s done
+docker	Build image	2026-12-17T17:24:50.4535237Z #6 extracting sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712
+docker	Build image	2026-12-17T17:24:50.4672993Z #6 extracting sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 0.2s done
+docker	Build image	2026-12-17T17:24:50.4673837Z #6 DONE 1.0s
+docker	Build image	2026-12-17T17:24:50.7119152Z 
+docker	Build image	2026-12-17T17:24:50.7120281Z #6 [1/5] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+docker	Build image	2026-12-17T17:24:50.7121166Z #6 extracting sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233 done
+docker	Build image	2026-12-17T17:24:50.7121542Z #6 DONE 1.0s
+docker	Build image	2026-12-17T17:24:50.7121681Z 
+docker	Build image	2026-12-17T17:24:50.7121824Z #7 [2/5] WORKDIR /app
+docker	Build image	2026-12-17T17:24:50.7122047Z #7 DONE 0.1s
+docker	Build image	2026-12-17T17:24:50.7122176Z 
+docker	Build image	2026-12-17T17:24:50.7122375Z #8 [3/5] COPY requirements.txt .
+docker	Build image	2026-12-17T17:24:50.7122643Z #8 DONE 0.0s
+docker	Build image	2026-12-17T17:24:50.7122770Z 
+docker	Build image	2026-12-17T17:24:50.7122926Z #9 [4/5] RUN pip install --no-cache-dir -r requirements.txt
+docker	Build image	2026-12-17T17:24:51.6694859Z #9 1.108 Collecting flask==3.0.3 (from -r requirements.txt (line 1))
+docker	Build image	2026-12-17T17:24:51.7727657Z #9 1.140   Downloading flask-3.0.3-py3-none-any.whl.metadata (3.2 kB)
+docker	Build image	2026-12-17T17:24:51.7729243Z #9 1.160 Collecting Werkzeug>=3.0.0 (from flask==3.0.3->-r requirements.txt (line 1))
+docker	Build image	2026-12-17T17:24:51.7730094Z #9 1.168   Downloading werkzeug-3.1.9-py3-none-any.whl.metadata (4.1 kB)
+docker	Build image	2026-12-17T17:24:51.7731024Z #9 1.183 Collecting Jinja2>=3.1.2 (from flask==3.0.3->-r requirements.txt (line 1))
+docker	Build image	2026-12-17T17:24:51.7731843Z #9 1.191   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+docker	Build image	2026-12-17T17:24:51.7732595Z #9 1.203 Collecting itsdangerous>=2.1.2 (from flask==3.0.3->-r requirements.txt (line 1))
+docker	Build image	2026-12-17T17:24:51.7733438Z #9 1.212   Downloading itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+docker	Build image	2026-12-17T17:24:51.8779261Z #9 1.228 Collecting click>=8.1.3 (from flask==3.0.3->-r requirements.txt (line 1))
+docker	Build image	2026-12-17T17:24:51.8779945Z #9 1.236   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+docker	Build image	2026-12-17T17:24:51.8780398Z #9 1.247 Collecting blinker>=1.6.2 (from flask==3.0.3->-r requirements.txt (line 1))
+docker	Build image	2026-12-17T17:24:51.8780876Z #9 1.255   Downloading blinker-1.9.0-py3-none-any.whl.metadata (1.6 kB)
+docker	Build image	2026-12-17T17:24:51.8781348Z #9 1.297 Collecting MarkupSafe>=2.0 (from Jinja2>=3.1.2->flask==3.0.3->-r requirements.txt (line 1))
+docker	Build image	2026-12-17T17:24:51.8781965Z #9 1.305   Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+docker	Build image	2026-12-17T17:24:51.8782606Z #9 1.317 Downloading flask-3.0.3-py3-none-any.whl (101 kB)
+docker	Build image	2026-12-17T17:24:52.1080594Z #9 1.337 Downloading blinker-1.9.0-py3-none-any.whl (8.5 kB)
+docker	Build image	2026-12-17T17:24:52.1081055Z #9 1.345 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+docker	Build image	2026-12-17T17:24:52.1081463Z #9 1.355 Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+docker	Build image	2026-12-17T17:24:52.1081851Z #9 1.365 Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+docker	Build image	2026-12-17T17:24:52.1082197Z #9 1.375 Downloading werkzeug-3.1.9-py3-none-any.whl (228 kB)
+docker	Build image	2026-12-17T17:24:52.1082747Z #9 1.385 Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+docker	Build image	2026-12-17T17:24:52.1083366Z #9 1.396 Installing collected packages: MarkupSafe, itsdangerous, click, blinker, Werkzeug, Jinja2, flask
+docker	Build image	2026-12-17T17:24:52.2068348Z #9 1.645 Successfully installed Jinja2-3.1.6 MarkupSafe-3.0.4 Werkzeug-3.1.9 blinker-1.9.0 click-8.5.1 flask-3.0.3 itsdangerous-2.2.0
+docker	Build image	2026-12-17T17:24:52.3447318Z #9 1.646 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+docker	Build image	2026-12-17T17:24:52.3448877Z #9 1.708 
+docker	Build image	2026-12-17T17:24:52.3449363Z #9 1.708 [notice] A new release of pip is available: 25.0.1 -> 26.3.1
+docker	Build image	2026-12-17T17:24:52.3449860Z #9 1.708 [notice] To update, run: pip install --upgrade pip
+docker	Build image	2026-12-17T17:24:52.3450306Z #9 DONE 1.8s
+docker	Build image	2026-12-17T17:24:52.5200450Z 
+docker	Build image	2026-12-17T17:24:52.5201148Z #10 [5/5] COPY . .
+docker	Build image	2026-12-17T17:24:52.5201637Z #10 DONE 0.0s
+docker	Build image	2026-12-17T17:24:52.5201791Z 
+docker	Build image	2026-12-17T17:24:52.5201880Z #11 exporting to image
+docker	Build image	2026-12-17T17:24:52.5202115Z #11 exporting layers
+docker	Build image	2026-12-17T17:24:52.7810614Z #11 exporting layers 0.4s done
+docker	Build image	2026-12-17T17:24:52.8844120Z #11 exporting manifest sha256:bb7b9c6f46aecbd9c2574ffaddc51c62768a2ffbc0533b1a898822e4b9f27917 done
+docker	Build image	2026-12-17T17:24:52.8845096Z #11 exporting config sha256:fcb91d6379769dfe47b8ddd41fcb84e70c55dd85291171f12af5b4361448690b done
+docker	Build image	2026-12-17T17:24:52.8846047Z #11 exporting attestation manifest sha256:59ac93a1c0cb72d6a3c323ae4654cce98ac6334d67366c7eba70558f75c58f07 done
+docker	Build image	2026-12-17T17:24:52.8847211Z #11 exporting manifest list sha256:ef13c2f78739d3252afffd1d2fa9b6ac763e042c3f1c0c2e28e918242e1226f0 done
+docker	Build image	2026-12-17T17:24:52.8847829Z #11 naming to ghcr.io/catokiy/pipeline-lab:e8e2b8cd01e4bb323d77e5ddf709e3ad8ef29ef3 done
+docker	Build image	2026-12-17T17:24:52.8848776Z #11 unpacking to ghcr.io/catokiy/pipeline-lab:e8e2b8cd01e4bb323d77e5ddf709e3ad8ef29ef3 0.1s done
+docker	Build image	2026-12-17T17:24:52.9219314Z #11 DONE 0.5s
+docker	Scan image with Trivy	﻿2026-12-17T17:24:52.9491473Z ##[group]Run aquasecurity/trivy-action@v0.36.0
+docker	Scan image with Trivy	2026-12-17T17:24:52.9491776Z with:
+docker	Scan image with Trivy	2026-12-17T17:24:52.9492116Z   image-ref: ghcr.io/catokiy/pipeline-lab:e8e2b8cd01e4bb323d77e5ddf709e3ad8ef29ef3
+docker	Scan image with Trivy	2026-12-17T17:24:52.9492502Z   severity: CRITICAL
+docker	Scan image with Trivy	2026-12-17T17:24:52.9492720Z   exit-code: 1
+docker	Scan image with Trivy	2026-12-17T17:24:52.9492960Z   scan-type: image
+docker	Scan image with Trivy	2026-12-17T17:24:52.9493167Z   scan-ref: .
+docker	Scan image with Trivy	2026-12-17T17:24:52.9493387Z   ignore-unfixed: false
+docker	Scan image with Trivy	2026-12-17T17:24:52.9493620Z   vuln-type: os,library
+docker	Scan image with Trivy	2026-12-17T17:24:52.9493834Z   format: table
+docker	Scan image with Trivy	2026-12-17T17:24:52.9494124Z   cache-dir: /home/runner/work/pipeline-lab/pipeline-lab/.cache/trivy
+docker	Scan image with Trivy	2026-12-17T17:24:52.9494438Z   list-all-pkgs: false
+docker	Scan image with Trivy	2026-12-17T17:24:52.9494644Z   version: v0.70.0
+docker	Scan image with Trivy	2026-12-17T17:24:52.9494886Z   cache: true
+docker	Scan image with Trivy	2026-12-17T17:24:52.9495095Z   skip-setup-trivy: false
+docker	Scan image with Trivy	2026-12-17T17:24:52.9497150Z   token-setup-trivy: ***
+docker	Scan image with Trivy	2026-12-17T17:24:52.9497376Z ##[endgroup]
+docker	Scan image with Trivy	2026-12-17T17:24:52.9550768Z ##[start-action display=Install Trivy;id=__aquasecurity_trivy-action.__aquasecurity_setup-trivy]
+docker	Scan image with Trivy	2026-12-17T17:24:52.9647057Z ##[group]Run aquasecurity/setup-trivy@3fb12ec12f41e471780db15c232d5dd185dcb514
+docker	Scan image with Trivy	2026-12-17T17:24:52.9647446Z with:
+docker	Scan image with Trivy	2026-12-17T17:24:52.9647643Z   version: v0.70.0
+docker	Scan image with Trivy	2026-12-17T17:24:52.9647881Z   cache: true
+docker	Scan image with Trivy	2026-12-17T17:24:52.9650212Z   token: ***
+docker	Scan image with Trivy	2026-12-17T17:24:52.9650453Z   path: $HOME/.local/bin
+docker	Scan image with Trivy	2026-12-17T17:24:52.9650708Z   github-server-url: https://github.com
+docker	Scan image with Trivy	2026-12-17T17:24:52.9651027Z ##[endgroup]
+docker	Scan image with Trivy	2026-12-17T17:24:52.9657606Z ##[start-action display=Binary dir;id=__aquasecurity_trivy-action.__aquasecurity_setup-trivy.binary-dir]
+docker	Scan image with Trivy	2026-12-17T17:24:52.9671700Z ##[group]Run echo "dir=$HOME/.local/bin/trivy-bin" >> $GITHUB_OUTPUT
+docker	Scan image with Trivy	2026-12-17T17:24:52.9672114Z ^[[36;1mecho "dir=$HOME/.local/bin/trivy-bin" >> $GITHUB_OUTPUT^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:52.9690648Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+docker	Scan image with Trivy	2026-12-17T17:24:52.9690961Z ##[endgroup]
+docker	Scan image with Trivy	2026-12-17T17:24:52.9750565Z ##[end-action id=__aquasecurity_trivy-action.__aquasecurity_setup-trivy.binary-dir;outcome=success;conclusion=success;duration_ms=9]
+docker	Scan image with Trivy	2026-12-17T17:24:52.9754216Z ##[start-action display=Check the version for caching;id=__aquasecurity_trivy-action.__aquasecurity_setup-trivy.__run]
+docker	Scan image with Trivy	2026-12-17T17:24:52.9760564Z ##[end-action id=__aquasecurity_trivy-action.__aquasecurity_setup-trivy.__run;outcome=skipped;conclusion=skipped;duration_ms=0]
+docker	Scan image with Trivy	2026-12-17T17:24:52.9762623Z ##[start-action display=Restore Trivy binary from cache;id=__aquasecurity_trivy-action.__aquasecurity_setup-trivy.cache]
+docker	Scan image with Trivy	2026-12-17T17:24:52.9803370Z ##[group]Run actions/cache/restore@9255dc7a253b0ccc959486e2bca901246202afeb
+docker	Scan image with Trivy	2026-12-17T17:24:52.9803736Z with:
+docker	Scan image with Trivy	2026-12-17T17:24:52.9803985Z   path: /home/runner/.local/bin/trivy-bin
+docker	Scan image with Trivy	2026-12-17T17:24:52.9804279Z   key: trivy-binary-v0.70.0-Linux-X64
+docker	Scan image with Trivy	2026-12-17T17:24:52.9804545Z   enableCrossOsArchive: false
+docker	Scan image with Trivy	2026-12-17T17:24:52.9804824Z   fail-on-cache-miss: false
+docker	Scan image with Trivy	2026-12-17T17:24:52.9805067Z   lookup-only: false
+docker	Scan image with Trivy	2026-12-17T17:24:52.9805302Z ##[endgroup]
+docker	Scan image with Trivy	2026-12-17T17:24:53.4901475Z Cache hit for: trivy-binary-v0.70.0-Linux-X64
+docker	Scan image with Trivy	2026-12-17T17:24:54.8735638Z Received 0 of 43744522 (0.0%), 0.0 MBs/sec
+docker	Scan image with Trivy	2026-12-17T17:24:55.6992818Z Received 43744522 of 43744522 (100.0%), 22.8 MBs/sec
+docker	Scan image with Trivy	2026-12-17T17:24:55.6993250Z Cache Size: ~42 MB (43744522 B)
+docker	Scan image with Trivy	2026-12-17T17:24:55.7011424Z [command]/usr/bin/tar -xf /home/runner/work/_temp/9a3fc505-97bc-49ac-b0c4-6051943a1e8a/cache.tzst -P -C /home/runner/work/pipeline-lab/pipeline-lab --use-compress-program unzstd
+docker	Scan image with Trivy	2026-12-17T17:24:55.8681201Z Cache restored successfully
+docker	Scan image with Trivy	2026-12-17T17:24:56.2079599Z Cache restored from key: trivy-binary-v0.70.0-Linux-X64
+docker	Scan image with Trivy	2026-12-17T17:24:56.2147755Z ##[end-action id=__aquasecurity_trivy-action.__aquasecurity_setup-trivy.cache;outcome=success;conclusion=success;duration_ms=3238]
+docker	Scan image with Trivy	2026-12-17T17:24:56.2152198Z ##[start-action display=Checkout install script;id=__aquasecurity_trivy-action.__aquasecurity_setup-trivy.__actions_checkout]
+docker	Scan image with Trivy	2026-12-17T17:24:56.2160299Z ##[end-action id=__aquasecurity_trivy-action.__aquasecurity_setup-trivy.__actions_checkout;outcome=skipped;conclusion=skipped;duration_ms=0]
+docker	Scan image with Trivy	2026-12-17T17:24:56.2163709Z ##[start-action display=Install Trivy;id=__aquasecurity_trivy-action.__aquasecurity_setup-trivy.__run_2]
+docker	Scan image with Trivy	2026-12-17T17:24:56.2171179Z ##[end-action id=__aquasecurity_trivy-action.__aquasecurity_setup-trivy.__run_2;outcome=skipped;conclusion=skipped;duration_ms=0]
+docker	Scan image with Trivy	2026-12-17T17:24:56.2174163Z ##[start-action display=Add Trivy binary to $GITHUB_PATH;id=__aquasecurity_trivy-action.__aquasecurity_setup-trivy.__run_3]
+docker	Scan image with Trivy	2026-12-17T17:24:56.2194236Z ##[group]Run echo /home/runner/.local/bin/trivy-bin >> $GITHUB_PATH
+docker	Scan image with Trivy	2026-12-17T17:24:56.2194708Z ^[[36;1mecho /home/runner/.local/bin/trivy-bin >> $GITHUB_PATH^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.2212085Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+docker	Scan image with Trivy	2026-12-17T17:24:56.2212489Z ##[endgroup]
+docker	Scan image with Trivy	2026-12-17T17:24:56.2251774Z ##[end-action id=__aquasecurity_trivy-action.__aquasecurity_setup-trivy.__run_3;outcome=success;conclusion=success;duration_ms=7]
+docker	Scan image with Trivy	2026-12-17T17:24:56.2253938Z ##[start-action display=Save Trivy binary to cache;id=__aquasecurity_trivy-action.__aquasecurity_setup-trivy.__actions_cache]
+docker	Scan image with Trivy	2026-12-17T17:24:56.2261141Z ##[end-action id=__aquasecurity_trivy-action.__aquasecurity_setup-trivy.__actions_cache;outcome=skipped;conclusion=skipped;duration_ms=0]
+docker	Scan image with Trivy	2026-12-17T17:24:56.2271600Z ##[end-action id=__aquasecurity_trivy-action.__aquasecurity_setup-trivy;outcome=success;conclusion=success;duration_ms=3271]
+docker	Scan image with Trivy	2026-12-17T17:24:56.2273571Z ##[start-action display=Get current date;id=__aquasecurity_trivy-action.date]
+docker	Scan image with Trivy	2026-12-17T17:24:56.2286260Z ##[group]Run echo "date=$(date +'%Y-%m-%d')" >> $GITHUB_OUTPUT
+docker	Scan image with Trivy	2026-12-17T17:24:56.2286684Z ^[[36;1mecho "date=$(date +'%Y-%m-%d')" >> $GITHUB_OUTPUT^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.2303370Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+docker	Scan image with Trivy	2026-12-17T17:24:56.2303697Z ##[endgroup]
+docker	Scan image with Trivy	2026-12-17T17:24:56.2370561Z ##[end-action id=__aquasecurity_trivy-action.date;outcome=success;conclusion=success;duration_ms=9]
+docker	Scan image with Trivy	2026-12-17T17:24:56.2372597Z ##[start-action display=Restore DB from cache;id=__aquasecurity_trivy-action.__actions_cache]
+docker	Scan image with Trivy	2026-12-17T17:24:56.2405161Z ##[group]Run actions/cache@27d5ce7f107fe9357f9df03efb73ab90386fccae
+docker	Scan image with Trivy	2026-12-17T17:24:56.2405502Z with:
+docker	Scan image with Trivy	2026-12-17T17:24:56.2405797Z   path: /home/runner/work/pipeline-lab/pipeline-lab/.cache/trivy
+docker	Scan image with Trivy	2026-12-17T17:24:56.2406172Z   key: cache-trivy-2026-12-17
+docker	Scan image with Trivy	2026-12-17T17:24:56.2406433Z   restore-keys: cache-trivy-
+docker	Scan image with Trivy	2026-12-17T17:24:56.2406706Z   enableCrossOsArchive: false
+docker	Scan image with Trivy	2026-12-17T17:24:56.2406965Z   fail-on-cache-miss: false
+docker	Scan image with Trivy	2026-12-17T17:24:56.2407275Z   lookup-only: false
+docker	Scan image with Trivy	2026-12-17T17:24:56.2407510Z   save-always: false
+docker	Scan image with Trivy	2026-12-17T17:24:56.2407741Z ##[endgroup]
+docker	Scan image with Trivy	2026-12-17T17:24:56.6077832Z Cache not found for input keys: cache-trivy-2026-12-17, cache-trivy-
+docker	Scan image with Trivy	2026-12-17T17:24:56.6130562Z ##[end-action id=__aquasecurity_trivy-action.__actions_cache;outcome=success;conclusion=success;duration_ms=375]
+docker	Scan image with Trivy	2026-12-17T17:24:56.6139039Z ##[start-action display=Set GitHub Path;id=__aquasecurity_trivy-action.__run]
+docker	Scan image with Trivy	2026-12-17T17:24:56.6154781Z ##[group]Run echo "$GITHUB_ACTION_PATH" >> $GITHUB_PATH
+docker	Scan image with Trivy	2026-12-17T17:24:56.6155309Z ^[[36;1mecho "$GITHUB_ACTION_PATH" >> $GITHUB_PATH^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6172211Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+docker	Scan image with Trivy	2026-12-17T17:24:56.6172523Z env:
+docker	Scan image with Trivy	2026-12-17T17:24:56.6172915Z   GITHUB_ACTION_PATH: /home/runner/work/_actions/aquasecurity/trivy-action/v0.36.0
+docker	Scan image with Trivy	2026-12-17T17:24:56.6173273Z ##[endgroup]
+docker	Scan image with Trivy	2026-12-17T17:24:56.6213536Z ##[end-action id=__aquasecurity_trivy-action.__run;outcome=success;conclusion=success;duration_ms=7]
+docker	Scan image with Trivy	2026-12-17T17:24:56.6215740Z ##[start-action display=Clear Trivy Envs file;id=__aquasecurity_trivy-action.__run_2]
+docker	Scan image with Trivy	2026-12-17T17:24:56.6228716Z ##[group]Run rm -f trivy_envs.txt
+docker	Scan image with Trivy	2026-12-17T17:24:56.6229025Z ^[[36;1mrm -f trivy_envs.txt^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6229292Z ^[[36;1mtouch trivy_envs.txt^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6243146Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+docker	Scan image with Trivy	2026-12-17T17:24:56.6243502Z ##[endgroup]
+docker	Scan image with Trivy	2026-12-17T17:24:56.6306653Z ##[end-action id=__aquasecurity_trivy-action.__run_2;outcome=success;conclusion=success;duration_ms=9]
+docker	Scan image with Trivy	2026-12-17T17:24:56.6311503Z ##[start-action display=Set Trivy environment variables;id=__aquasecurity_trivy-action.__run_3]
+docker	Scan image with Trivy	2026-12-17T17:24:56.6324156Z ##[group]Run # Note: There is currently no way to distinguish between undefined variables and empty strings in GitHub Actions.
+docker	Scan image with Trivy	2026-12-17T17:24:56.6324908Z ^[[36;1m# Note: There is currently no way to distinguish between undefined variables and empty strings in GitHub Actions.^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6325484Z ^[[36;1m# This limitation affects how we handle default values and empty inputs.^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6325991Z ^[[36;1m# For more information, see: https://github.com/actions/runner/issues/924^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6326332Z ^[[36;1m^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6326688Z ^[[36;1m# The following logic implements the configuration priority described in the README:^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6327067Z ^[[36;1m#^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6327280Z ^[[36;1m# Inputs^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6327510Z ^[[36;1m# Environment Variables^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6327778Z ^[[36;1m# Config File^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6328023Z ^[[36;1m# Defaults^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6328247Z ^[[36;1m#^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6329045Z ^[[36;1m# As noted above defaults are awkward to handle as GitHub Actions will inject those values as the input^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6329621Z ^[[36;1m# if the caller doesn't provide them, thus if the input matches the default we don't set it as we^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6330146Z ^[[36;1m# can't tell the difference.  Plus if we did set it when it was the default value then it could potentially^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6330751Z ^[[36;1m# override an external environment variable, or something in the callers configuration file, which then wouldn't^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6331275Z ^[[36;1m# match the configuration priority that is documented.^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6331600Z ^[[36;1mset_env_var_if_provided() {^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6331852Z ^[[36;1m  local var_name="$1"^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6332133Z ^[[36;1m  local input_value="$2"^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6332414Z ^[[36;1m  local default_value="$3"^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6332657Z ^[[36;1m^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6332943Z ^[[36;1m  if [ -n "$input_value" ] && [ "$input_value" != "$default_value" ]; then^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6333368Z ^[[36;1m    # If action was provided with explicit input by the caller set that^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6333801Z ^[[36;1m    # Use printf %q to safely escape special characters and prevent command injection^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6334261Z ^[[36;1m    printf 'export %s=%q\n' "$var_name" "$input_value" >> trivy_envs.txt^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6334582Z ^[[36;1m  fi^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6334819Z ^[[36;1m}^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6335015Z ^[[36;1m^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6335289Z ^[[36;1m# Set environment variables, handling those with default values^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6335820Z ^[[36;1m# cf. https://aquasecurity.github.io/trivy/latest/docs/configuration/#environment-variables^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6336266Z ^[[36;1mset_env_var_if_provided "TRIVY_INPUT" "$INPUT_INPUT" ""^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6336835Z ^[[36;1mset_env_var_if_provided "TRIVY_EXIT_CODE" "$INPUT_EXIT_CODE" ""^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6337248Z ^[[36;1mset_env_var_if_provided "TRIVY_IGNORE_UNFIXED" "$INPUT_IGNORE_UNFIXED" "false"^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6337742Z ^[[36;1mset_env_var_if_provided "TRIVY_PKG_TYPES" "$INPUT_VULN_TYPE" "os,library"^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6338225Z ^[[36;1mset_env_var_if_provided "TRIVY_SEVERITY" "$INPUT_SEVERITY" "UNKNOWN,LOW,MEDIUM,HIGH,CRITICAL"^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6338816Z ^[[36;1mset_env_var_if_provided "TRIVY_FORMAT" "$INPUT_FORMAT" "table"^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6339252Z ^[[36;1mset_env_var_if_provided "TRIVY_TEMPLATE" "$INPUT_TEMPLATE" ""^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6339625Z ^[[36;1mset_env_var_if_provided "TRIVY_OUTPUT" "$INPUT_OUTPUT" ""^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6340020Z ^[[36;1mset_env_var_if_provided "TRIVY_SKIP_DIRS" "$INPUT_SKIP_DIRS" ""^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6340430Z ^[[36;1mset_env_var_if_provided "TRIVY_SKIP_FILES" "$INPUT_SKIP_FILES" ""^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6340874Z ^[[36;1mset_env_var_if_provided "TRIVY_TIMEOUT" "$INPUT_TIMEOUT" ""^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6341266Z ^[[36;1mset_env_var_if_provided "TRIVY_IGNORE_POLICY" "$INPUT_IGNORE_POLICY" ""^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6341659Z ^[[36;1mset_env_var_if_provided "TRIVY_QUIET" "$INPUT_HIDE_PROGRESS" ""^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6342111Z ^[[36;1mset_env_var_if_provided "TRIVY_LIST_ALL_PKGS" "$INPUT_LIST_ALL_PKGS" "false"^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6342517Z ^[[36;1mset_env_var_if_provided "TRIVY_SCANNERS" "$INPUT_SCANNERS" ""^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6342887Z ^[[36;1mset_env_var_if_provided "TRIVY_CONFIG" "$INPUT_TRIVY_CONFIG" ""^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6343385Z ^[[36;1mset_env_var_if_provided "TRIVY_TF_VARS" "$INPUT_TF_VARS" ""^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6343792Z ^[[36;1mset_env_var_if_provided "TRIVY_DOCKER_HOST" "$INPUT_DOCKER_HOST" ""^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6357093Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+docker	Scan image with Trivy	2026-12-17T17:24:56.6357462Z env:
+docker	Scan image with Trivy	2026-12-17T17:24:56.6357669Z   INPUT_INPUT: 
+docker	Scan image with Trivy	2026-12-17T17:24:56.6357922Z   INPUT_EXIT_CODE: 1
+docker	Scan image with Trivy	2026-12-17T17:24:56.6358212Z   INPUT_IGNORE_UNFIXED: false
+docker	Scan image with Trivy	2026-12-17T17:24:56.6358748Z   INPUT_VULN_TYPE: os,library
+docker	Scan image with Trivy	2026-12-17T17:24:56.6359202Z   INPUT_SEVERITY: CRITICAL
+docker	Scan image with Trivy	2026-12-17T17:24:56.6359437Z   INPUT_FORMAT: table
+docker	Scan image with Trivy	2026-12-17T17:24:56.6359723Z   INPUT_TEMPLATE: 
+docker	Scan image with Trivy	2026-12-17T17:24:56.6359938Z   INPUT_OUTPUT: 
+docker	Scan image with Trivy	2026-12-17T17:24:56.6360139Z   INPUT_SKIP_DIRS: 
+docker	Scan image with Trivy	2026-12-17T17:24:56.6360363Z   INPUT_SKIP_FILES: 
+docker	Scan image with Trivy	2026-12-17T17:24:56.6360598Z   INPUT_TIMEOUT: 
+docker	Scan image with Trivy	2026-12-17T17:24:56.6360857Z   INPUT_IGNORE_POLICY: 
+docker	Scan image with Trivy	2026-12-17T17:24:56.6361080Z   INPUT_HIDE_PROGRESS: 
+docker	Scan image with Trivy	2026-12-17T17:24:56.6361291Z   INPUT_LIST_ALL_PKGS: false
+docker	Scan image with Trivy	2026-12-17T17:24:56.6361559Z   INPUT_SCANNERS: 
+docker	Scan image with Trivy	2026-12-17T17:24:56.6361774Z   INPUT_TRIVY_CONFIG: 
+docker	Scan image with Trivy	2026-12-17T17:24:56.6362023Z   INPUT_TF_VARS: 
+docker	Scan image with Trivy	2026-12-17T17:24:56.6362231Z   INPUT_DOCKER_HOST: 
+docker	Scan image with Trivy	2026-12-17T17:24:56.6362475Z ##[endgroup]
+docker	Scan image with Trivy	2026-12-17T17:24:56.6399500Z ##[end-action id=__aquasecurity_trivy-action.__run_3;outcome=success;conclusion=success;duration_ms=8]
+docker	Scan image with Trivy	2026-12-17T17:24:56.6402726Z ##[start-action display=Run Trivy;id=__aquasecurity_trivy-action.__run_4]
+docker	Scan image with Trivy	2026-12-17T17:24:56.6414881Z ##[group]Run entrypoint.sh
+docker	Scan image with Trivy	2026-12-17T17:24:56.6415165Z ^[[36;1mentrypoint.sh^[[0m
+docker	Scan image with Trivy	2026-12-17T17:24:56.6427826Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+docker	Scan image with Trivy	2026-12-17T17:24:56.6428195Z env:
+docker	Scan image with Trivy	2026-12-17T17:24:56.6428413Z   INPUT_SCAN_TYPE: image
+docker	Scan image with Trivy	2026-12-17T17:24:56.6428945Z   INPUT_IMAGE_REF: ghcr.io/catokiy/pipeline-lab:e8e2b8cd01e4bb323d77e5ddf709e3ad8ef29ef3
+docker	Scan image with Trivy	2026-12-17T17:24:56.6429401Z   INPUT_SCAN_REF: .
+docker	Scan image with Trivy	2026-12-17T17:24:56.6429643Z   INPUT_TRIVYIGNORES: 
+docker	Scan image with Trivy	2026-12-17T17:24:56.6429879Z   INPUT_GITHUB_PAT: 
+docker	Scan image with Trivy	2026-12-17T17:24:56.6430107Z   INPUT_LIMIT_SEVERITIES_FOR_SARIF: 
+docker	Scan image with Trivy	2026-12-17T17:24:56.6430471Z   TRIVY_CACHE_DIR: /home/runner/work/pipeline-lab/pipeline-lab/.cache/trivy
+docker	Scan image with Trivy	2026-12-17T17:24:56.6430819Z ##[endgroup]
+docker	Scan image with Trivy	2026-12-17T17:24:56.6487049Z Running Trivy with options: trivy image ghcr.io/catokiy/pipeline-lab:e8e2b8cd01e4bb323d77e5ddf709e3ad8ef29ef3
+docker	Scan image with Trivy	2026-12-17T17:24:56.6920782Z 2026-12-17T17:24:56Z	INFO	[vulndb] Need to update DB
+docker	Scan image with Trivy	2026-12-17T17:24:56.6921537Z 2026-12-17T17:24:56Z	INFO	[vulndb] Downloading vulnerability DB...
+docker	Scan image with Trivy	2026-12-17T17:24:56.6922101Z 2026-12-17T17:24:56Z	INFO	[vulndb] Downloading artifact...	repo="mirror.gcr.io/aquasec/trivy-db:2"
+docker	Scan image with Trivy	2026-12-17T17:25:01.5374189Z 30.02 MiB / 148.38 MiB [------------>_______________________________________________] 20.23% ? p/s ?88.21 MiB / 148.38 MiB [----------------------------------->________________________] 59.45% ? p/s ?145.70 MiB / 148.38 MiB [--------------------------------------------------------->_] 98.20% ? p/s ?148.38 MiB / 148.38 MiB [------------------------------------------->] 100.00% 197.29 MiB p/s ETA 0s148.38 MiB / 148.38 MiB [------------------------------------------->] 100.00% 197.29 MiB p/s ETA 0s148.38 MiB / 148.38 MiB [------------------------------------------->] 100.00% 197.29 MiB p/s ETA 0s148.38 MiB / 148.38 MiB [------------------------------------------->] 100.00% 184.56 MiB p/s ETA 0s148.38 MiB / 148.38 MiB [------------------------------------------->] 100.00% 184.56 MiB p/s ETA 0s148.38 MiB / 148.38 MiB [------------------------------------------->] 100.00% 184.56 MiB p/s ETA 0s148.38 MiB / 148.38 MiB [------------------------------------------->] 100.00% 172.65 MiB p/s ETA 0s148.38 MiB / 148.38 MiB [------------------------------------------->] 100.00% 172.65 MiB p/s ETA 0s148.38 MiB / 148.38 MiB [------------------------------------------->] 100.00% 172.65 MiB p/s ETA 0s148.38 MiB / 148.38 MiB [------------------------------------------->] 100.00% 161.51 MiB p/s ETA 0s148.38 MiB / 148.38 MiB [------------------------------------------->] 100.00% 161.51 MiB p/s ETA 0s148.38 MiB / 148.38 MiB [------------------------------------------->] 100.00% 161.51 MiB p/s ETA 0s148.38 MiB / 148.38 MiB [------------------------------------------->] 100.00% 151.09 MiB p/s ETA 0s148.38 MiB / 148.38 MiB [------------------------------------------->] 100.00% 151.09 MiB p/s ETA 0s148.38 MiB / 148.38 MiB [------------------------------------------->] 100.00% 151.09 MiB p/s ETA 0s148.38 MiB / 148.38 MiB [-----------------------------------------------] 100.00% 43.11 MiB p/s 3.6s2026-12-17T17:25:01Z	INFO	[vulndb] Artifact successfully downloaded	repo="mirror.gcr.io/aquasec/trivy-db:2"
+docker	Scan image with Trivy	2026-12-17T17:25:01.5409574Z 2026-12-17T17:25:01Z	INFO	[vuln] Vulnerability scanning is enabled
+docker	Scan image with Trivy	2026-12-17T17:25:01.5410764Z 2026-12-17T17:25:01Z	INFO	[secret] Secret scanning is enabled
+docker	Scan image with Trivy	2026-12-17T17:25:01.5425194Z 2026-12-17T17:25:01Z	INFO	[secret] If your scanning is slow, please try '--scanners vuln' to disable secret scanning
+docker	Scan image with Trivy	2026-12-17T17:25:01.5427346Z 2026-12-17T17:25:01Z	INFO	[secret] Please see https://trivy.dev/docs/v0.70/guide/scanner/secret#recommendation for faster secret detection
+docker	Scan image with Trivy	2026-12-17T17:25:02.7851149Z 2026-12-17T17:25:02Z	INFO	[python] Licenses acquired from one or more METADATA files may be subject to additional terms. Use `--debug` flag to see all affected packages.
+docker	Scan image with Trivy	2026-12-17T17:25:03.1676176Z 2026-12-17T17:25:03Z	INFO	Detected OS	family="debian" version="13.8"
+docker	Scan image with Trivy	2026-12-17T17:25:03.1676983Z 2026-12-17T17:25:03Z	INFO	[debian] Detecting vulnerabilities...	os_version="13" pkg_num=87
+docker	Scan image with Trivy	2026-12-17T17:25:03.1764689Z 2026-12-17T17:25:03Z	INFO	Number of language-specific files	num=1
+docker	Scan image with Trivy	2026-12-17T17:25:03.1765246Z 2026-12-17T17:25:03Z	INFO	[python-pkg] Detecting vulnerabilities...
+docker	Scan image with Trivy	2026-12-17T17:25:03.1772146Z 2026-12-17T17:25:03Z	WARN	Using severities from other vendors for some vulnerabilities. Read https://trivy.dev/docs/v0.70/guide/scanner/vulnerability#severity-selection for details.
+docker	Scan image with Trivy	2026-12-17T17:25:03.1849072Z 
+docker	Scan image with Trivy	2026-12-17T17:25:03.1849568Z Report Summary
+docker	Scan image with Trivy	2026-12-17T17:25:03.1850120Z 
+docker	Scan image with Trivy	2026-12-17T17:25:03.1850843Z ┌───────────────────────────────────────────────────────────────────────────────┬────────────┬─────────────────┬─────────┐
+docker	Scan image with Trivy	2026-12-17T17:25:03.1851428Z │                                    Target                                     │    Type    │ Vulnerabilities │ Secrets │
+docker	Scan image with Trivy	2026-12-17T17:25:03.1852172Z ├───────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+docker	Scan image with Trivy	2026-12-17T17:25:03.1860443Z │ ghcr.io/catokiy/pipeline-lab:e8e2b8cd01e4bb323d77e5ddf709e3ad8ef29ef3 (debian │   debian   │        0        │    -    │
+docker	Scan image with Trivy	2026-12-17T17:25:03.1861402Z │ 13.8)                                                                         │            │                 │         │
+docker	Scan image with Trivy	2026-12-17T17:25:03.1862150Z ├───────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+docker	Scan image with Trivy	2026-12-17T17:25:03.1863137Z │ usr/local/lib/python3.12/site-packages/blinker-1.9.0.dist-info/METADATA       │ python-pkg │        0        │    -    │
+docker	Scan image with Trivy	2026-12-17T17:25:03.1864195Z ├───────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+docker	Scan image with Trivy	2026-12-17T17:25:03.1865055Z │ usr/local/lib/python3.12/site-packages/click-8.5.1.dist-info/METADATA         │ python-pkg │        0        │    -    │
+docker	Scan image with Trivy	2026-12-17T17:25:03.1866158Z ├───────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+docker	Scan image with Trivy	2026-12-17T17:25:03.1867152Z │ usr/local/lib/python3.12/site-packages/flask-3.0.3.dist-info/METADATA         │ python-pkg │        0        │    -    │
+docker	Scan image with Trivy	2026-12-17T17:25:03.1867662Z 
+docker	Scan image with Trivy	2026-12-17T17:25:03.1867837Z 📣 ^[[34mNotices:^[[0m
+docker	Scan image with Trivy	2026-12-17T17:25:03.1868271Z   - Version 0.77.0 of Trivy is now available, current version is 0.70.0
+docker	Scan image with Trivy	2026-12-17T17:25:03.1868712Z 
+docker	Scan image with Trivy	2026-12-17T17:25:03.1868973Z To suppress version checks, run Trivy scans with the --skip-version-check flag
+docker	Scan image with Trivy	2026-12-17T17:25:03.1869378Z 
+docker	Scan image with Trivy	2026-12-17T17:25:03.1869892Z ├───────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+docker	Scan image with Trivy	2026-12-17T17:25:03.1870734Z │ usr/local/lib/python3.12/site-packages/itsdangerous-2.2.0.dist-info/METADATA  │ python-pkg │        0        │    -    │
+docker	Scan image with Trivy	2026-12-17T17:25:03.1871595Z ├───────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+docker	Scan image with Trivy	2026-12-17T17:25:03.1872358Z │ usr/local/lib/python3.12/site-packages/jinja2-3.1.6.dist-info/METADATA        │ python-pkg │        0        │    -    │
+docker	Scan image with Trivy	2026-12-17T17:25:03.1873192Z ├───────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+docker	Scan image with Trivy	2026-12-17T17:25:03.1873958Z │ usr/local/lib/python3.12/site-packages/markupsafe-3.0.4.dist-info/METADATA    │ python-pkg │        0        │    -    │
+docker	Scan image with Trivy	2026-12-17T17:25:03.1874799Z ├───────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+docker	Scan image with Trivy	2026-12-17T17:25:03.1875773Z │ usr/local/lib/python3.12/site-packages/pip-25.0.1.dist-info/METADATA          │ python-pkg │        0        │    -    │
+docker	Scan image with Trivy	2026-12-17T17:25:03.1876711Z ├───────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+docker	Scan image with Trivy	2026-12-17T17:25:03.1877752Z │ usr/local/lib/python3.12/site-packages/werkzeug-3.1.9.dist-info/METADATA      │ python-pkg │        0        │    -    │
+docker	Scan image with Trivy	2026-12-17T17:25:03.1878979Z └───────────────────────────────────────────────────────────────────────────────┴────────────┴─────────────────┴─────────┘
+docker	Scan image with Trivy	2026-12-17T17:25:03.1879481Z Legend:
+docker	Scan image with Trivy	2026-12-17T17:25:03.1880258Z - '-': Not scanned
+docker	Scan image with Trivy	2026-12-17T17:25:03.1880558Z - '0': Clean (no security findings detected)
+docker	Scan image with Trivy	2026-12-17T17:25:03.1880785Z 
+docker	Scan image with Trivy	2026-12-17T17:25:03.1896871Z ##[end-action id=__aquasecurity_trivy-action.__run_4;outcome=success;conclusion=success;duration_ms=6549]
+docker	Scan image with Trivy	2026-12-17T17:25:03.1899634Z ##[start-action display=Remove Trivy Envs file;id=__aquasecurity_trivy-action.__run_5]
+docker	Scan image with Trivy	2026-12-17T17:25:03.1956957Z ##[group]Run rm -f trivy_envs.txt
+docker	Scan image with Trivy	2026-12-17T17:25:03.1957286Z ^[[36;1mrm -f trivy_envs.txt^[[0m
+docker	Scan image with Trivy	2026-12-17T17:25:03.1975485Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+docker	Scan image with Trivy	2026-12-17T17:25:03.1975863Z ##[endgroup]
+docker	Scan image with Trivy	2026-12-17T17:25:03.2034470Z ##[end-action id=__aquasecurity_trivy-action.__run_5;outcome=success;conclusion=success;duration_ms=13]
+docker	Post Scan image with Trivy	﻿2026-12-17T17:25:03.2208387Z Post job cleanup.
+docker	Post Scan image with Trivy	2026-12-17T17:25:03.2212590Z ##[start-action display=Restore DB from cache;id=__fea8b57b-f09b-4f70-8f4d-32d1997f1e60.__actions_cache]
+docker	Post Scan image with Trivy	2026-12-17T17:25:03.2242741Z Post job cleanup.
+docker	Post Scan image with Trivy	2026-12-17T17:25:03.3479053Z [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/pipeline-lab/pipeline-lab --files-from manifest.txt --use-compress-program zstdmt
+docker	Post Scan image with Trivy	2026-12-17T17:25:05.9977297Z Sent 11468800 of 110812233 (10.3%), 10.9 MBs/sec
+docker	Post Scan image with Trivy	2026-12-17T17:25:06.9980341Z Sent 59768832 of 110812233 (53.9%), 28.5 MBs/sec
+docker	Post Scan image with Trivy	2026-12-17T17:25:07.9990659Z Sent 106430464 of 110812233 (96.0%), 33.8 MBs/sec
+docker	Post Scan image with Trivy	2026-12-17T17:25:08.2099267Z Sent 110812233 of 110812233 (100.0%), 32.9 MBs/sec
+docker	Post Scan image with Trivy	2026-12-17T17:25:08.5078021Z Cache saved with key: cache-trivy-2026-12-17
+docker	Post Scan image with Trivy	2026-12-17T17:25:08.5137365Z ##[end-action id=__fea8b57b-f09b-4f70-8f4d-32d1997f1e60.__actions_cache;outcome=success;conclusion=success;duration_ms=5292]
+docker	Post Scan image with Trivy	2026-12-17T17:25:08.5140098Z ##[start-action display=Install Trivy;id=__fea8b57b-f09b-4f70-8f4d-32d1997f1e60.__aquasecurity_setup-trivy]
+docker	Post Scan image with Trivy	2026-12-17T17:25:08.5200542Z Post job cleanup.
+docker	Post Scan image with Trivy	2026-12-17T17:25:08.5204222Z ##[end-action id=__fea8b57b-f09b-4f70-8f4d-32d1997f1e60.__aquasecurity_setup-trivy;outcome=success;conclusion=success;duration_ms=6]
+docker	Post Run actions/checkout@v4	﻿2026-12-17T17:25:08.5249702Z Post job cleanup.
+docker	Post Run actions/checkout@v4	2026-12-17T17:25:08.5913909Z [command]/usr/bin/git version
+docker	Post Run actions/checkout@v4	2026-12-17T17:25:08.5947200Z git version 2.56.1
+docker	Post Run actions/checkout@v4	2026-12-17T17:25:08.5977868Z Temporarily overriding HOME='/home/runner/work/_temp/552696fe-b644-4f9a-bf99-b638ad577f74' before making global git config changes
+docker	Post Run actions/checkout@v4	2026-12-17T17:25:08.5982882Z Adding repository directory to the temporary git global config as a safe directory
+docker	Post Run actions/checkout@v4	2026-12-17T17:25:08.5983508Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/pipeline-lab/pipeline-lab
+docker	Post Run actions/checkout@v4	2026-12-17T17:25:08.6012984Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+docker	Post Run actions/checkout@v4	2026-12-17T17:25:08.6036975Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+docker	Post Run actions/checkout@v4	2026-12-17T17:25:08.6228148Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+docker	Post Run actions/checkout@v4	2026-12-17T17:25:08.6247575Z http.https://github.com/.extraheader
+docker	Post Run actions/checkout@v4	2026-12-17T17:25:08.6256137Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+docker	Post Run actions/checkout@v4	2026-12-17T17:25:08.6280810Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+docker	Post Run actions/checkout@v4	2026-12-17T17:25:08.6456591Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+docker	Post Run actions/checkout@v4	2026-12-17T17:25:08.6483640Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+docker	Complete job	﻿2026-12-17T17:25:08.6779605Z Cleaning up orphan processes
+docker	Complete job	2026-12-17T17:25:08.7032328Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

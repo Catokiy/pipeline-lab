@@ -1,0 +1,3 @@
+Before rollback: 2026-12-17T21:25:18+03:00
+{"service":"demo-app","track":"rollback-demo","version":"0.2.0"}
+

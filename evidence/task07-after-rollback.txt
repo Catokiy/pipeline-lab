@@ -1,0 +1,4 @@
+Rollback command: docker compose -f docker-compose.deploy.yml up -d app
+After rollback: 2026-12-17T21:25:50+03:00
+{"service":"demo-app","version":"0.1.0"}
+Elapsed: 13 seconds

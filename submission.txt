@@ -1,0 +1,4 @@
+Лабораторная работа «Сквозной пайплайн»
+
+Репозиторий: https://github.com/Catokiy/pipeline-lab
+Отчёт: https://github.com/Catokiy/pipeline-lab/blob/main/REPORT.md

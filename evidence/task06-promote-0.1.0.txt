@@ -1,0 +1,179 @@
+[
+  {
+    "path": "docker-release-local/pipeline-lab/0.1.0/sha256__40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861",
+    "type": "file",
+    "size": 29842182,
+    "created": "2026-12-17T18:18:41.591Z",
+    "modified": "2026-11-24T05:26:38.000Z",
+    "sha1": "e2ab717f984a75ff037a401d5e4026e53e5f098a",
+    "sha256": "40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861",
+    "md5": "9eb841d7c62f9c1b6cb16238464b7627",
+    "props": {
+      "sha256": [
+        "40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861"
+      ]
+    }
+  },
+  {
+    "path": "docker-release-local/pipeline-lab/0.1.0/sha256__dd52815dd29c7744eff80c2dc97174c7d3deaa330fe5356cbda7d2bd73a966fa",
+    "type": "file",
+    "size": 771,
+    "created": "2026-12-17T18:19:23.915Z",
+    "modified": "2026-12-17T17:34:14.000Z",
+    "sha1": "06769488569979ead17c70fe3258b951e2116c9c",
+    "sha256": "dd52815dd29c7744eff80c2dc97174c7d3deaa330fe5356cbda7d2bd73a966fa",
+    "md5": "1ed5938d76495a08e228b9e2599dc2b0",
+    "props": {
+      "sha256": [
+        "dd52815dd29c7744eff80c2dc97174c7d3deaa330fe5356cbda7d2bd73a966fa"
+      ]
+    }
+  },
+  {
+    "path": "docker-release-local/pipeline-lab/0.1.0/sha256__d81a3c641c3e7c6bca43d9d5918e9defcc65622fe3175cec4ef8754220c7d8a7",
+    "type": "file",
+    "size": 91,
+    "created": "2026-12-17T18:19:23.966Z",
+    "modified": "2026-12-17T17:34:14.000Z",
+    "sha1": "4a0969e97fc1a4fdc8068da95927fc1f684d7556",
+    "sha256": "d81a3c641c3e7c6bca43d9d5918e9defcc65622fe3175cec4ef8754220c7d8a7",
+    "md5": "e992c68d1cb3c395717aed2b239563ab",
+    "props": {
+      "sha256": [
+        "d81a3c641c3e7c6bca43d9d5918e9defcc65622fe3175cec4ef8754220c7d8a7"
+      ]
+    }
+  },
+  {
+    "path": "docker-release-local/pipeline-lab/0.1.0/sha256__286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233",
+    "type": "file",
+    "size": 248,
+    "created": "2026-12-17T18:18:41.700Z",
+    "modified": "2026-11-24T08:08:04.000Z",
+    "sha1": "62c71e58dec1acddf0b2869b594cfa00386cbfd6",
+    "sha256": "286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233",
+    "md5": "10df7bfc28e9cc6bc07007accce31634",
+    "props": {
+      "sha256": [
+        "286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233"
+      ]
+    }
+  },
+  {
+    "path": "docker-release-local/pipeline-lab/0.1.0/sha256__90b3832c0d249d504362486f9bd843d7bab2d0c1b231f46b9f64210547743012",
+    "type": "file",
+    "size": 7257,
+    "created": "2026-12-17T18:19:22.144Z",
+    "modified": "2026-12-17T17:44:14.000Z",
+    "sha1": "3e6ad91664189aa8aa364053afb87e57c52ab2bd",
+    "sha256": "90b3832c0d249d504362486f9bd843d7bab2d0c1b231f46b9f64210547743012",
+    "md5": "e232feaff083d9f8de69af1534f8b863",
+    "props": {
+      "sha256": [
+        "90b3832c0d249d504362486f9bd843d7bab2d0c1b231f46b9f64210547743012"
+      ]
+    }
+  },
+  {
+    "path": "docker-release-local/pipeline-lab/0.1.0/manifest.json",
+    "type": "file",
+    "size": 1810,
+    "created": "2026-12-17T18:19:27.275Z",
+    "modified": "2026-12-17T18:19:27.275Z",
+    "sha1": "5f7641bfb47d96c129258a3e738a99eecf47180d",
+    "sha256": "753200f9070d8906f6d2f87b0d3b2ecfec370acfa0206ff1cc57340a5e2d8fdf",
+    "md5": "2e4cdca2ff5abfff63b19e03a3f14da3",
+    "props": {
+      "artifactory.content-type": [
+        "application/vnd.oci.image.manifest.v1+json"
+      ],
+      "docker.architecture": [
+        "amd64"
+      ],
+      "docker.config.media.type": [
+        "application/vnd.oci.image.config.v1+json"
+      ],
+      "docker.manifest": [
+        "0.1.0"
+      ],
+      "docker.manifest.digest": [
+        "sha256:753200f9070d8906f6d2f87b0d3b2ecfec370acfa0206ff1cc57340a5e2d8fdf"
+      ],
+      "docker.manifest.type": [
+        "application/vnd.oci.image.manifest.v1+json"
+      ],
+      "docker.os": [
+        "linux"
+      ],
+      "docker.repoName": [
+        "pipeline-lab"
+      ],
+      "oci.artifact.type": [
+        "application/vnd.oci.image.config.v1+json"
+      ],
+      "sha256": [
+        "753200f9070d8906f6d2f87b0d3b2ecfec370acfa0206ff1cc57340a5e2d8fdf"
+      ]
+    }
+  },
+  {
+    "path": "docker-release-local/pipeline-lab/0.1.0/sha256__bbdcd4d0690d89bbcf4ea66717beccc4346bc2fea5faff019aeb9ca33d21122c",
+    "type": "file",
+    "size": 158,
+    "created": "2026-12-17T18:19:24.913Z",
+    "modified": "2026-12-17T17:34:15.000Z",
+    "sha1": "5ae058a7b6629edaa46adfd27aa4bc0a02e85fe9",
+    "sha256": "bbdcd4d0690d89bbcf4ea66717beccc4346bc2fea5faff019aeb9ca33d21122c",
+    "md5": "fc9a7c6eb2008c08b6d0118bd57842a8",
+    "props": {
+      "sha256": [
+        "bbdcd4d0690d89bbcf4ea66717beccc4346bc2fea5faff019aeb9ca33d21122c"
+      ]
+    }
+  },
+  {
+    "path": "docker-release-local/pipeline-lab/0.1.0/sha256__e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712",
+    "type": "file",
+    "size": 12122319,
+    "created": "2026-12-17T18:18:41.687Z",
+    "modified": "2026-11-24T08:08:03.000Z",
+    "sha1": "e059c3ea40b45e1afd043ae67fe07da89b656159",
+    "sha256": "e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712",
+    "md5": "b3fc8645467f0a718736225cd800cf2e",
+    "props": {
+      "sha256": [
+        "e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712"
+      ]
+    }
+  },
+  {
+    "path": "docker-release-local/pipeline-lab/0.1.0/sha256__68ae832ed220f035434734448d74e43edc0ec17e3e823285115caab10ea9bc16",
+    "type": "file",
+    "size": 4992883,
+    "created": "2026-12-17T18:19:23.989Z",
+    "modified": "2026-12-17T17:34:16.000Z",
+    "sha1": "56bbc499f6bc7a1839d1db730d65c310d6ff3a85",
+    "sha256": "68ae832ed220f035434734448d74e43edc0ec17e3e823285115caab10ea9bc16",
+    "md5": "e5fee154ef7acc8822fcb9a5f68a1108",
+    "props": {
+      "sha256": [
+        "68ae832ed220f035434734448d74e43edc0ec17e3e823285115caab10ea9bc16"
+      ]
+    }
+  },
+  {
+    "path": "docker-release-local/pipeline-lab/0.1.0/sha256__30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6",
+    "type": "file",
+    "size": 1290225,
+    "created": "2026-12-17T18:18:43.273Z",
+    "modified": "2026-11-24T08:08:03.000Z",
+    "sha1": "73d9c406974c23ede84e01a0428a93da84cd7e4b",
+    "sha256": "30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6",
+    "md5": "63d0522244df869811c532590c21d09e",
+    "props": {
+      "sha256": [
+        "30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6"
+      ]
+    }
+  }
+]

@@ -1,0 +1,8 @@
+Health: {"status":"ok"}
+
+Root: {"service":"demo-app","track":"rollback-demo","version":"1.0.0"}
+
+NAME                   IMAGE                                                    COMMAND                  SERVICE       CREATED             STATUS                       PORTS
+artifactory            releases-docker.jfrog.io/jfrog/artifactory-jcr:latest    "/usr/local/bin/fips…"   artifactory   About an hour ago   Up About an hour (healthy)   0.0.0.0:8081-8082->8081-8082/tcp
+artifactory-postgres   postgres:16-alpine                                       "docker-entrypoint.s…"   postgres      About an hour ago   Up About an hour (healthy)   5432/tcp
+demo-app               localhost:8081/docker-release-local/pipeline-lab:1.0.0   "python -m flask --a…"   app           13 seconds ago      Up 2 seconds                 0.0.0.0:8080->8000/tcp
